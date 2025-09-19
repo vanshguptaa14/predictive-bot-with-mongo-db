@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Predictive Analytics Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📊 Predictive Analytics Dashboard</h1>
+  <input type="file" id="fileInput" accept=".csv">
+  <input type="text" id="target" placeholder="Target column (optional)">
+  <button id="uploadBtn">Upload & Analyze</button>
+
+  <h3>Process & Conclusion</h3>
+  <p id="conclusion"></p>
+
+  <h3>Ask a Question</h3>
+  <input type="text" id="question" placeholder="e.g. Which column has highest average?">
+  <button id="askBtn">Ask</button>
+  <pre id="answer"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
